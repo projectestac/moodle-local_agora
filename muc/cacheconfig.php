@@ -1363,17 +1363,14 @@ global $CFG;
       'selectedsharingoption' => 2,
       'userinputsharingkey' => '',
     ),
-    'theme_boost_union/hookoverrides' => 
+    'theme_boost_union/hooksuppress' => 
     array (
       'mode' => 1,
       'simplekeys' => true,
-      'simpledata' => false,
       'canuselocalstore' => true,
       'staticacceleration' => false,
       'component' => 'theme_boost_union',
-      'area' => 'hookoverrides',
-      'selectedsharingoption' => 2,
-      'userinputsharingkey' => '',
+      'area' => 'hooksuppress',
     ),
     'theme_boost_union/fontawesomeicons' => 
     array (
